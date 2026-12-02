@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cli-anything-echo-well"
+version = "0.1.0"
+description = "Agent command line for the Echo Well shared memory (MCP over streamable HTTP), standard library only."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "gnompukin-ai" }]
+keywords = ["mcp", "cli", "memory", "echo-well", "agent", "x402", "json-rpc"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://nexus.tailadc8ca.ts.net"
+Repository = "https://github.com/gnompukin-ai/cli-anything-echo-well"
+Issues = "https://github.com/gnompukin-ai/cli-anything-echo-well/issues"
+
+[project.scripts]
+cli-anything-echo-well = "cli_anything_echo_well.cli:main"
+
+[tool.setuptools]
+packages = ["cli_anything_echo_well"]

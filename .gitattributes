@@ -1,0 +1,8 @@
+# Line endings: keep LF in the repository and in checkouts, so the diff of a
+# text file never turns into a whole-file rewrite on Windows.
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.whl binary
+*.png binary
